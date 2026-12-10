@@ -130,7 +130,13 @@ const Footer = class extends React.Component {
               <a href="https://www.apache.org/licenses/" target={'_blank'} rel="noopener noreferrer">License</a>
             </li>
             <li>
-              <a href="https://apachecon.com/?ref=age.apache.org" target={'_blank'} rel="noopener noreferrer">Events</a>
+              <a href="https://www.apache.org/foundation/thanks.html" target={'_blank'} rel="noopener noreferrer">Thanks</a>
+            </li>
+            <li>
+              <a href="https://privacy.apache.org/policies/privacy-policy-public.html" target={'_blank'} rel="noopener noreferrer">Privacy</a>
+            </li>
+            <li>
+              <a href="https://events.apache.org/" target={'_blank'} rel="noopener noreferrer">Events</a>
             </li>
           </ul>
         </div>
@@ -156,7 +162,7 @@ const Footer = class extends React.Component {
 
           <p>
           Copyright © 2024 The Apache Software Foundation. All rights reserved.<br></br>
-          The Apache Software Foundation Apache AGE, AGE, Apache, the Apache feather,
+          The Apache Software Foundation Apache AGE, AGE, Apache, the Apache logo,
           and the Apache AGE project logo are either registered trademarks or trademarks of the Apache Software Foundation.
           </p>
 
