@@ -58,6 +58,7 @@ Apache AGE's documentation
    advanced/prepared_statements
    advanced/plpgsql
    advanced/sql_in_cypher
+   advanced/access_control
 
 .. toctree::
    :caption: Contributing
