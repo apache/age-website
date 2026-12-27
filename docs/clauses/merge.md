@@ -56,7 +56,7 @@ If there exists a vertex with the label 'Critic', that vertex will be returned. 
 
 ### Merge Single Vertex with Properties
 
-Merging a vertex node with properties where not all properties match any existing vertex.
+This pattern matches vertices with both the specified name and age, regardless of label. The existing Charlie Sheen vertex has no age property, so this example creates an unlabeled vertex.
 
 Query
 
@@ -67,15 +67,13 @@ RETURN charlie
 $$) as (v agtype);
 ```
 
-If there exists a vertex with the label 'Critic', that vertex will be returned. Otherwise, the vertex will be created and returned.
-
 <table>
   <tr>
    <td><strong>v</strong>
    </td>
   </tr>
   <tr>
-   <td>{id: 0; label: ‘Actor’: properties:{name: 'Charlie Sheen', age: 10}}::vertex
+   <td>{id: 0; label: ''; properties:{name: 'Charlie Sheen', age: 10}}::vertex
    </td>
   </tr>
   <tr>
@@ -84,7 +82,7 @@ If there exists a vertex with the label 'Critic', that vertex will be returned. 
   </tr>
 </table>
 
-If there exists a vertex with all properties, that vertex will be returned. Otherwise, a new vertex with the name 'Charlie Sheen' will be created and returned.
+Running the query again matches the vertex just created.
 
 
 ### Merge a Single Vertex Specifying Both Label and Property
